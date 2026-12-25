@@ -1,4 +1,4 @@
-# Winreality
+# WIN Reality
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,105 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Winreality is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/winreality
+WIN Reality (WIN Reality, LLC, based in Austin, Texas) builds virtual reality and AI-powered baseball and softball training. Its Train VR app for Meta Quest headsets lets hitters face simulated pitching and work through training tracks, Swing AI analyzes swings, and SmartPark serves facilities and organizations. Players, parents and coaches from youth rec through college and pro use a web dashboard to build workouts and track progress. No public developer API or documentation is published on its site.
+
+**Areas:** Company · Virtual Reality · Sports Technology · Baseball · Softball · Artificial Intelligence · Athletic Training
+
+## WIN Reality on APIs.io
+
+Everything profiled for WIN Reality is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/winreality/](https://apis.io/providers/winreality/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [WIN Reality Domain Security](https://apis.io/security/winreality/winreality-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [WIN Reality Plans Pricing](https://apis.io/plans/winreality/winreality-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [WIN Reality Rate Limits](https://apis.io/rate-limits/winreality/winreality-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://winreality.com/)
+- [Getting started](https://winreality.com/quick-start-guide/)
+- [Support](https://winreality.com/support/)
+- [Changelog](https://winreality.com/changelogs/)
+- [Blog](https://winreality.com/blog/)
+- [Terms of service](https://winreality.com/terms-of-service/)
+- [Privacy policy](https://winreality.com/privacy-policy/)
+- [GitHub](https://github.com/Winreality)
+
+## API Evangelist rating
+
+**Kin Score 19.3** — emerging · rubric 0.30.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 19.0 |
+| Access clarity | 43.0 |
+
+**Agent readiness 24.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/winreality/](https://apis.io/providers/winreality/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for WIN Reality: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/winreality/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
